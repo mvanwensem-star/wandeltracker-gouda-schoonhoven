@@ -1,6 +1,6 @@
 {
- "name": "Wandeltracker Gouda - Schoonhoven",
- "short_name": "Wandeltracker",
+ "name": "Wandelroutes Daphne en Marcel",
+ "short_name": "Wandelroutes",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
